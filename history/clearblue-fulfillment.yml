@@ -1,7 +1,7 @@
 url: cb.bplnordic.com
-status: up
-code: 200
-responseTime: 1489
-lastUpdated: 2026-11-30T03:53:40.059Z
+status: down
+code: 500
+responseTime: 10901
+lastUpdated: 2026-12-01T11:28:16.934Z
 startTime: 2026-11-26T05:51:24.616Z
 generator: Upptime <https://github.com/upptime/upptime>
