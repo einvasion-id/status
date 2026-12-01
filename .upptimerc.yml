@@ -13,12 +13,16 @@ sites:
     url: https://babyplan.se
   - name: Babyplan.no
     url: https://babyplan.no
+  - name: Babyplan.fr
+    url: https://babyplan.fr
   - name: Billige-Teste.dk
     url: https://billige-teste.dk
   - name: Billiga-Tester.se
     url: https://billiga-tester.se
   - name: Billige-Tester.no
     url: https://billige-tester.no
+  - name: Testdegrossesse.fr
+    url: https://testsdegrossesse.fr
   - name: Clearblueshop.dk
     url: https://clearblueshop.dk
   - name: Clearblueshop.se
@@ -26,7 +30,7 @@ sites:
   - name: Clearblueshop.no
     url: https://clearblueshop.no
   - name: Clearblue Fulfillment
-    url: cb.bplnordic.com
+    url: https://cb.bplnordic.com
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
