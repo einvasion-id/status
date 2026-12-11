@@ -209,11 +209,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/testsdegrossesse.fr.ico",
     "slug": "testdegrossesse-fr",
     "status": "up",
-    "uptime": "94.63%",
+    "uptime": "94.67%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "94.63%",
-    "uptimeYear": "94.63%",
+    "uptimeMonth": "94.67%",
+    "uptimeYear": "94.67%",
     "time": 600,
     "timeDay": 204,
     "timeWeek": 464,
@@ -293,11 +293,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/cb.bplnordic.com.ico",
     "slug": "clearblue-fulfillment",
     "status": "down",
-    "uptime": "98.90%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.90%",
-    "uptimeYear": "98.90%",
+    "uptime": "98.47%",
+    "uptimeDay": "93.35%",
+    "uptimeWeek": "99.05%",
+    "uptimeMonth": "98.47%",
+    "uptimeYear": "98.47%",
     "time": 2128,
     "timeDay": 0,
     "timeWeek": 1695,
@@ -305,7 +305,7 @@
     "timeYear": 2128,
     "dailyMinutesDown": {
       "2026-12-01": 242,
-      "2026-12-11": 0
+      "2026-12-11": 96
     }
   }
 ]
