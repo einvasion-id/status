@@ -1,6 +1,7 @@
 # Change these first
 owner: einvasion-id # Your GitHub organization or username, where this repository lives
 repo: status # The name of this repository
+user-agent: EInvasion-Upptime/1.0
 
 sites:
   - name: E-Invasion
