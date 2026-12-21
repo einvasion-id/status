@@ -24,6 +24,8 @@ sites:
     url: https://billige-tester.no
   - name: Testdegrossesse.fr
     url: https://testsdegrossesse.fr
+    headers:
+    - "User-Agent: EInvasion-Upptime/1.0"
   - name: Clearblueshop.dk
     url: https://clearblueshop.dk
   - name: Clearblueshop.se
