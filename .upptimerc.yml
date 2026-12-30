@@ -16,6 +16,8 @@ sites:
     url: https://babyplan.no
   - name: Babyplan.fr
     url: https://babyplan.fr
+    headers:
+    - "User-Agent: EInvasion-Upptime/1.0"
   - name: Billige-Teste.dk
     url: https://billige-teste.dk
   - name: Billiga-Tester.se
